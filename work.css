@@ -107,7 +107,7 @@ body {
 
 .hero h1 {
   margin: 0;
-  font-family: Arial, sans-serif;          /* la misma letra del logo y del cartel BONS */
+  font-family: var(--serif);          /* la misma letra del logo y del cartel BONS */
   font-weight: 400;
   letter-spacing: -.01em;
   max-width: 15ch;                 /* corta la frase en varias líneas cortas */
@@ -195,11 +195,11 @@ body {
 #sobre-mi h2 {
   margin-top: 0; margin-bottom: 28px;
   font-family: var(--serif);
-  font-weight: 400;
+  font-weight: 700;                 /* negrita */
   font-size: clamp(2rem, 4vw, 2.8rem);
   color: var(--malva-oscuro);
 }
-#sobre-mi p { margin: 0 0 18px; }
+#sobre-mi p { margin: 0 0 18px; font-weight: 500; }   /* más negrita: 400 es normal, 600 más fuerte */
 .sobre-foto img {
   display: block;
   width: 100%;
@@ -292,7 +292,7 @@ html { scroll-behavior: smooth; }
   content: "";
   position: absolute;
   inset: 0;
-  background: rgba(238, 235, 235, 0.3);       /* más lámina: subí el .5 (hasta 1) · menos lámina: bajalo (0 = sin lámina) */
+  background: rgba(251, 246, 247, .5);       /* más lámina: subí el .5 (hasta 1) · menos lámina: bajalo (0 = sin lámina) */
   pointer-events: none;
 }
 
@@ -309,8 +309,8 @@ html { scroll-behavior: smooth; }
   text-transform: none;                      /* todo en minúscula */
   position: relative;
   z-index: 1;                                /* el texto queda por encima de la lámina */
-  color: #57394f                /* el mismo color del logo "bons." */
-  -webkit-text-stroke .04em /* el texto queda por encima de la lámina */;   /* la engorda: subí el .04em para hacerla más gordita */
+  color: var(--malva-oscuro);                /* el mismo color del logo "bons." */
+  -webkit-text-stroke: .04em var(--malva-oscuro);   /* la engorda: subí el .04em para hacerla más gordita */
   animation: entrar 3.2s cubic-bezier(.2, .65, .25, 1) .4s both;   /* velocidad: subí el 3.2s para que vaya más lento */
 }
 @keyframes entrar {
